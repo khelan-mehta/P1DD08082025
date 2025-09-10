@@ -1,0 +1,4022 @@
+Proj   "P1DD08082025"  
+   ProgramVersion = "eQUEST 3.65.7175"
+   BDBaseVersion = 25
+   ProductCode = "eQUEST"
+   WeatherFile = "TMY2\CAN_ON_Sarnia.CS.717460_TMYx.2009-2023.bin"
+   CreateDate = 1748587841
+   ModDate = 1757493080
+   RunDate = 1749668314
+   LibraryFile = "eQ_Lib.dat"
+   ActiveMode = 0
+   InputModule = 1
+   Address = "4 Bruce Ave,, Leamington, ON N8H 4C3"
+   CityStateZip = ""
+   Render3DObjtype[1] = 1
+   Render3DObjtype[2] = 1
+   UseCameraData = 1
+   ClippingRange = ( 213.382, 375.588 )
+   FocalPoint = ( 54, 20.325, 9.92929 )
+   Position = ( -87.4614, -224.692, 43.3437 )
+   ViewUpVector = ( 0, 0, 1 )
+   ViewAngle = 16.499
+   InterfaceMode = 0
+   AllowWizard = 1
+   NotProjFile = "P1DD08082025"
+   InputUnitsType = "English"
+   OutputUnitsType = "English"
+   PreviousName = "Burak Avenue 30/5/2025 2"
+   ProjTreeType = ( 0, 1, 1, 1, 1, 0 )
+   ProjTreeID = ( 10000, 10120036, 10080001, 10670000, 10550000, 790001 )
+   ProjTreeLabel = ( "Project:  'Burak Avenue 30/5/2025 2'", 
+                     "FFSouth Win (G.S2.E4.W1)", 
+                     "LBFWest Perim Spc (B.W2)", 
+                     "DHW Plant 1 Wtr Htr (1)", 
+                     "BFSSW Perim Zn (G.SSW1)", "Utility Rates" )
+   ..
+
+MainWiz   "P1DD08082025"  
+   ProductCode = "eQUEST"
+   WizardType = "Design Development"
+   DebugID = 0
+   AllowCustWinDoor = 1
+   ScreenIDArrIdx = 2
+   ScreenIDArrID = 18
+   Coverage = "User Selected"
+   WeatherFile = "TMY2\CAN_ON_Sarnia.CS.717460_TMYx.2009-2023.bin"
+   ElecUtility = "- file -"
+   GasUtility = "- file -"
+   ElecRate = "Custom Elec Rate"
+   UserElecRate[1] = "Custom Elec Rate"
+   UserFuelRate = "Custom Gas Rate"
+   BldgType = "Unknown, Custom or Mixed Use"
+   HVACDefaulted = 1
+   ..
+
+ShellWiz   "Basement"  
+   NamePrefix = "BF"
+   ScreenIDArrIdx = 25
+   ScreenIDArrID = 87
+   ShellPos_Dir = "East"
+   ShellPos_Dist = 0
+   ShellPos_Specify = 1
+   BldgX = 0
+   BldgY = 0
+   BldgZ = -4
+   BackgroundShell = "- none -"
+   Footprint = "- custom -"
+   Orientation = "North"
+   FlrToFlr = 8.8
+   FlrToCeiling = 7.8
+   ZoningPattern = "- custom -"
+   NumMCZnGrps = 0
+   DiagLink = "Upper BF Diag Data"
+   ZoningCurrent = 1
+   NumFloorVertices = 27
+   FloorVertX[1] = 0
+   FloorVertX[2] = 28.85
+   FloorVertX[3] = 37.85
+   FloorVertX[4] = 65.85
+   FloorVertX[5] = 74
+   FloorVertX[6] = 74
+   FloorVertX[7] = 88.15
+   FloorVertX[8] = 89.85
+   FloorVertX[9] = 89.85
+   FloorVertX[10] = 94.35
+   FloorVertX[11] = 94.35
+   FloorVertX[12] = 94.5
+   FloorVertX[13] = 103
+   FloorVertX[14] = 103
+   FloorVertX[15] = 108
+   FloorVertX[16] = 108
+   FloorVertX[17] = 93
+   FloorVertX[18] = 65.85
+   FloorVertX[19] = 55.2
+   FloorVertX[20] = 49.55
+   FloorVertX[21] = 37.85
+   FloorVertX[22] = 28.85
+   FloorVertX[23] = 17.2
+   FloorVertX[24] = 11.55
+   FloorVertX[25] = 0
+   FloorVertX[26] = 0
+   FloorVertX[27] = 0
+   FloorVertY[1] = 8
+   FloorVertY[2] = 8
+   FloorVertY[3] = 8
+   FloorVertY[4] = 8
+   FloorVertY[5] = 8
+   FloorVertY[6] = 0
+   FloorVertY[7] = 0
+   FloorVertY[8] = 1.65
+   FloorVertY[9] = 8
+   FloorVertY[10] = 8
+   FloorVertY[11] = 19
+   FloorVertY[12] = 19
+   FloorVertY[13] = 19
+   FloorVertY[14] = 27
+   FloorVertY[15] = 27
+   FloorVertY[16] = 40.65
+   FloorVertY[17] = 40.65
+   FloorVertY[18] = 40.65
+   FloorVertY[19] = 40.65
+   FloorVertY[20] = 40.65
+   FloorVertY[21] = 40.65
+   FloorVertY[22] = 40.65
+   FloorVertY[23] = 40.65
+   FloorVertY[24] = 40.65
+   FloorVertY[25] = 40.65
+   FloorVertY[26] = 25.75
+   FloorVertY[27] = 20.55
+   AdiabaticCurrent = 1
+   ZoneGroupsOK = 1
+   DfltZnGrpName[1] = "UBFUnderground Areas"
+   DfltZnGrpName[2] = "UBFGround Floor"
+   DfltZnGrpName[3] = "UBFGround Floor"
+   DfltZnGrpName[4] = "UBFTypical Floor(s)"
+   DfltZnGrpName[5] = "UBFTypical Floor(s)"
+   DfltZnGrpName[6] = "UBFTop Floor"
+   DfltZnGrpName[7] = "UBFTop Floor"
+   DfltZnGrpName[8] = "UBFData Center"
+   CustomFootprint = 1
+   CustomZoning = 1
+   ActiveZoneIndex = 29
+   CustomRoofZoning = -1
+   ActiveRoofZoneIdx = 1
+   FloorArea = 3461.45
+   FloorPerimLen = 296.319
+   LastFootprint = 1
+   NumExtDoors3[1] = 0
+   NumExtDoors4[1] = 0
+   NumExtDoors5[1] = 0
+   SkyZonesCurrent = 1
+   SkyltZones[1] = 1
+   SkyltZones[2] = 1
+   SkyltZones[3] = 1
+   SkyltZones[4] = 1
+   SkyltZones[5] = 1
+   SkyltZones[6] = 1
+   SkyltZones[7] = 1
+   SkyltZones[8] = 1
+   SkyltZones[9] = 1
+   SkyltZones[10] = 1
+   SkyltZones[11] = 1
+   SkyltZones[12] = 1
+   SkyltZones[13] = 1
+   SkyltZones[14] = 1
+   SkyltZones[15] = 1
+   SkyltZones[16] = 1
+   SkyltZones[17] = 1
+   SkyltZones[18] = 1
+   SkyltZones[19] = 1
+   SkyltZones[20] = 1
+   SkyltZones[21] = 1
+   SkyltZones[22] = 1
+   SkyltZones[23] = 1
+   SkyltZones[24] = 1
+   SkyltZones[25] = 1
+   SkyltZones[26] = 1
+   SkyltZones[27] = 1
+   SkyltZones[28] = 1
+   SkyltZones[29] = 1
+   SkyPosCurrent = 1
+   DayZonesCurrent[3] = 1
+   DayltZones[401] = 1
+   DayltZones[402] = 1
+   DayltZones[403] = 1
+   DayltZones[404] = 1
+   DayltZones[405] = 1
+   DayltZones[406] = 1
+   DayltZones[407] = 0
+   DayltZones[408] = 0
+   DayltZones[409] = 0
+   DayltZones[410] = 1
+   DayltZones[411] = 1
+   DayltZones[412] = 1
+   DayltZones[413] = 0
+   DayltZones[414] = 1
+   DayltZones[415] = 0
+   DayltZones[416] = 0
+   DayltZones[417] = 1
+   DayltZones[418] = 1
+   DayltZones[419] = 0
+   DayltZones[420] = 0
+   DayltZones[421] = 1
+   DayltZones[422] = 0
+   DayltZones[423] = 0
+   DayltZones[424] = 1
+   DayltZones[425] = 0
+   DayltZones[426] = 1
+   DayltZones[427] = 0
+   DayltZones[428] = 1
+   DayltZones[429] = 1
+   WinDoorCurrent = 1
+   DetailsCurrent = ( 1, 1, 1 )
+   BDLNumDayltCtrls[401] = 0
+   BDLNumDayltCtrls[402] = 0
+   BDLNumDayltCtrls[403] = 0
+   BDLNumDayltCtrls[404] = 0
+   BDLNumDayltCtrls[405] = 0
+   BDLNumDayltCtrls[406] = 0
+   BDLNumDayltCtrls[407] = 0
+   BDLNumDayltCtrls[408] = 0
+   BDLNumDayltCtrls[409] = 0
+   BDLNumDayltCtrls[410] = 0
+   BDLNumDayltCtrls[411] = 0
+   BDLNumDayltCtrls[412] = 0
+   BDLNumDayltCtrls[413] = 0
+   BDLNumDayltCtrls[414] = 0
+   BDLNumDayltCtrls[415] = 0
+   BDLNumDayltCtrls[416] = 0
+   BDLNumDayltCtrls[417] = 0
+   BDLNumDayltCtrls[418] = 0
+   BDLNumDayltCtrls[419] = 0
+   BDLNumDayltCtrls[420] = 0
+   BDLNumDayltCtrls[421] = 0
+   BDLNumDayltCtrls[422] = 0
+   BDLNumDayltCtrls[423] = 0
+   BDLNumDayltCtrls[424] = 0
+   BDLNumDayltCtrls[425] = 0
+   BDLNumDayltCtrls[426] = 0
+   BDLNumDayltCtrls[427] = 0
+   BDLNumDayltCtrls[428] = 0
+   BDLNumDayltCtrls[429] = 0
+   OccShape[1] = "EL2 Occup Profile (S1)"
+   ILShape[1] = "EL2 InsLtg Profile (S1)"
+   ELDayShapes = ( "EL2 ExtLtg DayShape (Jan)", 
+                   "EL2 ExtLtg DayShape (Feb)", 
+                   "EL2 ExtLtg DayShape (Mar)", 
+                   "EL2 ExtLtg DayShape (Apr)", 
+                   "EL2 ExtLtg DayShape (May)", 
+                   "EL2 ExtLtg DayShape (Jun)", 
+                   "EL2 ExtLtg DayShape (Jul)", 
+                   "EL2 ExtLtg DayShape (Aug)", 
+                   "EL2 ExtLtg DayShape (Sep)", 
+                   "EL2 ExtLtg DayShape (Oct)", 
+                   "EL2 ExtLtg DayShape (Nov)", 
+                   "EL2 ExtLtg DayShape (Dec)" )
+   MiscShape[1] = "EL2 Misc Profile (S1)"
+   DHWShape[1] = "EL2 DHW Profile (S1)"
+   GroundExtFacets[1] = "Facet-0-0"
+   GroundExtFacets[2] = "Facet-0-1"
+   GroundExtFacets[3] = "Facet-0-2"
+   GroundExtFacets[4] = "Facet-0-3"
+   GroundExtFacets[5] = "Facet-0-4"
+   GroundExtFacets[6] = "Facet-0-5"
+   GroundExtFacets[7] = "Facet-0-6 60"
+   GroundExtFacets[8] = "Facet-0-7 61"
+   GroundExtFacets[9] = "Facet-0-8"
+   GroundExtFacets[10] = "Facet-0-9 62"
+   GroundExtFacets[11] = "Facet-0-10"
+   GroundExtFacets[12] = "Facet-0-11 64"
+   GroundExtFacets[13] = "Facet-0-12 65"
+   GroundExtFacets[14] = "Facet-0-13 66"
+   GroundExtFacets[15] = "Facet-0-14 67"
+   GroundExtFacets[16] = "Facet-0-15 68"
+   GroundExtFacets[17] = "Facet-0-16 69"
+   GroundExtFacets[18] = "Facet-0-17 70"
+   GroundExtFacets[19] = "Facet-0-18 71"
+   GroundExtFacets[20] = "Facet-0-19 72"
+   GroundExtFacets[21] = "Facet-0-20 73"
+   GroundExtFacets[22] = "Facet-0-21 74"
+   GroundExtFacets[23] = "Facet-0-22 75"
+   GroundExtFacets[24] = "Facet-0-23 76"
+   GroundExtFacets[25] = "Facet-0-24 77"
+   GroundExtFacets[26] = "Facet-0-25"
+   GroundExtFacets[27] = "Facet-0-26"
+   DaylitAreaCurrent[3] = 1
+   RoofZoneErrorCode = 4
+   ..
+
+ShapeWiz   "EL2 InsLtg Profile (S1)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Jan)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Feb)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Mar)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Apr)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (May)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Jun)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Jul)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Aug)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Sep)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Oct)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Nov)"  
+   ..
+
+DayShape   "EL2 ExtLtg DayShape (Dec)"  
+   ..
+
+ShapeWiz   "EL2 Misc Profile (S1)"  
+   ..
+
+ShapeWiz   "EL2 DHW Profile (S1)"  
+   ..
+
+ShapeWiz   "EL2 Occup Profile (S1)"  
+   ..
+
+ZnGrpWiz   "UBFGround Floor"  
+   ShortName = "GndFlr"
+   ..
+
+CustomZone   "Custom Zone 30"  
+   NumVerts = 9
+   X[1] = 0
+   X[2] = 28.85
+   X[3] = 28.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 15.55
+   X[7] = 15.55
+   X[8] = 11.55
+   X[9] = 0
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 20.55
+   Y[8] = 20.55
+   Y[9] = 20.55
+   ..
+
+CustomZone   "Custom Zone 31"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 28.85
+   X[6] = 28.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 21.25
+   Y[5] = 21.25
+   Y[6] = 20.5
+   ..
+
+CustomZone   "Custom Zone 32"  
+   NumVerts = 9
+   X[1] = 37.85
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 55.2
+   X[5] = 51.2
+   X[6] = 51.2
+   X[7] = 45.85
+   X[8] = 45.85
+   X[9] = 37.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 20.5
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 20.5
+   Y[9] = 20.5
+   ..
+
+CustomZone   "Custom Zone 33"  
+   NumVerts = 8
+   X[1] = 65.85
+   X[2] = 74
+   X[3] = 74
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 65.85
+   X[8] = 65.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 8.85
+   Y[4] = 8.85
+   Y[5] = 20.5
+   Y[6] = 21
+   Y[7] = 21
+   Y[8] = 20.5
+   ..
+
+CustomZone   "Custom Zone 34"  
+   NumVerts = 8
+   X[1] = 74
+   X[2] = 88.15
+   X[3] = 89.85
+   X[4] = 89.85
+   X[5] = 89.85
+   X[6] = 80.85
+   X[7] = 74.85
+   X[8] = 74
+   Y[1] = 0
+   Y[2] = 0
+   Y[3] = 1.65
+   Y[4] = 8
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 8.85
+   Y[8] = 8.85
+   ..
+
+CustomZone   "Custom Zone 35"  
+   NumVerts = 11
+   X[1] = 94.35
+   X[2] = 94.35
+   X[3] = 94.5
+   X[4] = 94.5
+   X[5] = 84.8
+   X[6] = 84.8
+   X[7] = 83.35
+   X[8] = 80.85
+   X[9] = 80.85
+   X[10] = 89.85
+   X[11] = 89.85
+   Y[1] = 8
+   Y[2] = 19
+   Y[3] = 19
+   Y[4] = 21.5
+   Y[5] = 21.5
+   Y[6] = 20.75
+   Y[7] = 19.3
+   Y[8] = 16.8
+   Y[9] = 8.85
+   Y[10] = 8.85
+   Y[11] = 8
+   ..
+
+CustomZone   "Custom Zone 36"  
+   NumVerts = 7
+   X[1] = 83.35
+   X[2] = 80.75
+   X[3] = 79.35
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 80.85
+   X[7] = 80.85
+   Y[1] = 19.3
+   Y[2] = 21.9
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 16.8
+   ..
+
+CustomZone   "Custom Zone 37"  
+   NumVerts = 8
+   X[1] = 80.75
+   X[2] = 80.8
+   X[3] = 80.8
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 74.85
+   X[8] = 79.35
+   Y[1] = 21.9
+   Y[2] = 21.95
+   Y[3] = 25.35
+   Y[4] = 25.35
+   Y[5] = 25
+   Y[6] = 21
+   Y[7] = 20.5
+   Y[8] = 20.5
+   ..
+
+CustomZone   "Custom Zone 38"  
+   NumVerts = 10
+   X[1] = 84.8
+   X[2] = 94.5
+   X[3] = 94.5
+   X[4] = 90.7
+   X[5] = 90.7
+   X[6] = 80.8
+   X[7] = 80.8
+   X[8] = 80.75
+   X[9] = 83.35
+   X[10] = 84.8
+   Y[1] = 21.5
+   Y[2] = 21.5
+   Y[3] = 27.5
+   Y[4] = 27.5
+   Y[5] = 25.15
+   Y[6] = 25.15
+   Y[7] = 21.95
+   Y[8] = 21.9
+   Y[9] = 19.3
+   Y[10] = 20.75
+   ..
+
+CustomZone   "Custom Zone 39"  
+   NumVerts = 6
+   X[1] = 103
+   X[2] = 103
+   X[3] = 103
+   X[4] = 94.5
+   X[5] = 94.5
+   X[6] = 94.5
+   Y[1] = 19
+   Y[2] = 27
+   Y[3] = 28.15
+   Y[4] = 28.15
+   Y[5] = 27.5
+   Y[6] = 19
+   ..
+
+CustomZone   "Custom Zone 40"  
+   NumVerts = 10
+   X[1] = 108
+   X[2] = 108
+   X[3] = 93
+   X[4] = 93
+   X[5] = 90.7
+   X[6] = 90.7
+   X[7] = 94.5
+   X[8] = 94.5
+   X[9] = 103
+   X[10] = 103
+   Y[1] = 27
+   Y[2] = 40.65
+   Y[3] = 40.65
+   Y[4] = 32.15
+   Y[5] = 32.15
+   Y[6] = 27.5
+   Y[7] = 27.5
+   Y[8] = 28.15
+   Y[9] = 28.15
+   Y[10] = 27
+   ..
+
+CustomZone   "Custom Zone 41"  
+   NumVerts = 11
+   X[1] = 93
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 65.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 80.8
+   X[8] = 80.8
+   X[9] = 90.7
+   X[10] = 90.7
+   X[11] = 93
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25
+   Y[5] = 25
+   Y[6] = 25.35
+   Y[7] = 25.35
+   Y[8] = 25.15
+   Y[9] = 25.15
+   Y[10] = 32.15
+   Y[11] = 32.15
+   ..
+
+CustomZone   "Custom Zone 42"  
+   NumVerts = 4
+   X[1] = 65.85
+   X[2] = 65.85
+   X[3] = 74.85
+   X[4] = 74.85
+   Y[1] = 25
+   Y[2] = 21
+   Y[3] = 21
+   Y[4] = 25
+   ..
+
+CustomZone   "Custom Zone 43"  
+   NumVerts = 5
+   X[1] = 65.85
+   X[2] = 55.2
+   X[3] = 55.2
+   X[4] = 55.2
+   X[5] = 65.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 25.75
+   Y[5] = 25.75
+   ..
+
+CustomZone   "Custom Zone 44"  
+   NumVerts = 4
+   X[1] = 55.2
+   X[2] = 55.2
+   X[3] = 65.85
+   X[4] = 65.85
+   Y[1] = 25.75
+   Y[2] = 20.5
+   Y[3] = 20.5
+   Y[4] = 25.75
+   ..
+
+CustomZone   "Custom Zone 45"  
+   NumVerts = 6
+   X[1] = 55.2
+   X[2] = 51.2
+   X[3] = 51.2
+   X[4] = 51.2
+   X[5] = 51.2
+   X[6] = 55.2
+   Y[1] = 29.5
+   Y[2] = 29.5
+   Y[3] = 25.25
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "Custom Zone 46"  
+   NumVerts = 4
+   X[1] = 49.55
+   X[2] = 49.55
+   X[3] = 55.2
+   X[4] = 55.2
+   Y[1] = 40.65
+   Y[2] = 29.5
+   Y[3] = 29.5
+   Y[4] = 40.65
+   ..
+
+CustomZone   "Custom Zone 47"  
+   NumVerts = 8
+   X[1] = 49.55
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 43.85
+   X[6] = 51.2
+   X[7] = 51.2
+   X[8] = 49.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 28.75
+   Y[4] = 25.25
+   Y[5] = 25.25
+   Y[6] = 25.25
+   Y[7] = 29.5
+   Y[8] = 29.5
+   ..
+
+CustomZone   "Custom Zone 48"  
+   NumVerts = 5
+   X[1] = 43.85
+   X[2] = 43.85
+   X[3] = 45.85
+   X[4] = 51.2
+   X[5] = 51.2
+   Y[1] = 25.25
+   Y[2] = 22.8
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 25.25
+   ..
+
+CustomZone   "Custom Zone 49"  
+   NumVerts = 7
+   X[1] = 37.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 45.85
+   X[5] = 45.85
+   X[6] = 43.85
+   X[7] = 43.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 25.25
+   ..
+
+CustomZone   "Custom Zone 50"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 40.65
+   Y[2] = 28.75
+   Y[3] = 28.75
+   Y[4] = 40.65
+   ..
+
+CustomZone   "Custom Zone 51"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 28.75
+   Y[2] = 25.25
+   Y[3] = 25.25
+   Y[4] = 28.75
+   ..
+
+CustomZone   "Custom Zone 52"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 21.25
+   Y[4] = 25.25
+   ..
+
+CustomZone   "Custom Zone 53"  
+   NumVerts = 9
+   X[1] = 28.85
+   X[2] = 17.2
+   X[3] = 17.2
+   X[4] = 15.55
+   X[5] = 15.55
+   X[6] = 20.85
+   X[7] = 22.85
+   X[8] = 22.85
+   X[9] = 28.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 25.25
+   Y[9] = 25.25
+   ..
+
+CustomZone   "Custom Zone 54"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 22.85
+   X[3] = 22.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 28.85
+   Y[1] = 25.25
+   Y[2] = 25.25
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "Custom Zone 55"  
+   NumVerts = 5
+   X[1] = 17.2
+   X[2] = 11.55
+   X[3] = 11.55
+   X[4] = 15.55
+   X[5] = 17.2
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 29.5
+   ..
+
+CustomZone   "Custom Zone 56"  
+   NumVerts = 4
+   X[1] = 11.55
+   X[2] = 11.55
+   X[3] = 15.55
+   X[4] = 15.55
+   Y[1] = 29.5
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 29.5
+   ..
+
+CustomZone   "Custom Zone 57"  
+   NumVerts = 5
+   X[1] = 11.55
+   X[2] = 0
+   X[3] = 0
+   X[4] = 11.55
+   X[5] = 11.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25.75
+   Y[5] = 29.5
+   ..
+
+CustomZone   "Custom Zone 58"  
+   NumVerts = 4
+   X[1] = 0
+   X[2] = 0
+   X[3] = 11.55
+   X[4] = 11.55
+   Y[1] = 25.75
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 25.75
+   ..
+
+FacetWiz   "Facet-0-0"  
+   ParentZoneIdx = 0
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 62"  
+   X = 5.44
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 63"  
+   X = 8.03
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 64"  
+   X = 10.62
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 65"  
+   X = 20.09
+   Y = 4
+   Width = 2.05
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 66"  
+   X = 22.14
+   Y = 4
+   Width = 2.05
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-1"  
+   ParentZoneIdx = 0
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-2"  
+   ParentZoneIdx = 1
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 67"  
+   X = 0.28
+   Y = 3.43
+   Width = 3.26
+   Height = 5.37
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 68"  
+   X = 5.46
+   Y = 3.43
+   Width = 3.26
+   Height = 5.37
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-3"  
+   ParentZoneIdx = 2
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 69"  
+   X = 3.95
+   Y = 4
+   Width = 2.05
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 70"  
+   X = 6
+   Y = 4
+   Width = 2.05
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 129"  
+   X = 15.06
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 130"  
+   X = 17.65
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 131"  
+   X = 20.24
+   Y = 4
+   Width = 2.59
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-4"  
+   ParentZoneIdx = 3
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 132"  
+   X = 2.37
+   Y = 3.43
+   Width = 3.26
+   Height = 5.37
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-5"  
+   ParentZoneIdx = 4
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 133"  
+   X = 0.71
+   Y = 4
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-6 60"  
+   ParentZoneIdx = 4
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-7 61"  
+   ParentZoneIdx = 4
+   SegmentNumber = 2
+   ..
+
+FacetWiz   "Facet-0-8"  
+   ParentZoneIdx = 4
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-9 62"  
+   ParentZoneIdx = 5
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-10"  
+   ParentZoneIdx = 5
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-11 64"  
+   ParentZoneIdx = 5
+   SegmentNumber = 10
+   ..
+
+FacetWiz   "Facet-0-12 65"  
+   ParentZoneIdx = 9
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-13 66"  
+   ParentZoneIdx = 9
+   SegmentNumber = 4
+   ..
+
+FacetWiz   "Facet-0-14 67"  
+   ParentZoneIdx = 10
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-15 68"  
+   ParentZoneIdx = 10
+   SegmentNumber = 1
+   ..
+
+WinWiz   "Custom Window 134"  
+   X = 4.9
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 135"  
+   X = 7.06
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-16 69"  
+   ParentZoneIdx = 10
+   SegmentNumber = 9
+   ..
+
+FacetWiz   "Facet-0-17 70"  
+   ParentZoneIdx = 11
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 136"  
+   X = 3.99
+   Y = 4
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 137"  
+   X = 6.24
+   Y = 4
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 138"  
+   X = 8.49
+   Y = 4
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 139"  
+   X = 17.07
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 140"  
+   X = 19.23
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-18 71"  
+   ParentZoneIdx = 13
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 141"  
+   X = 2.62
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 142"  
+   X = 4.78
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-19 72"  
+   ParentZoneIdx = 16
+   SegmentNumber = 3
+   ..
+
+FacetWiz   "Facet-0-20 73"  
+   ParentZoneIdx = 17
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 143"  
+   X = 3.82
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 144"  
+   X = 5.98
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-21 74"  
+   ParentZoneIdx = 20
+   SegmentNumber = 3
+   ..
+
+WinWiz   "Custom Window 145"  
+   X = 0.75
+   Y = 3.73
+   Width = 3.27
+   Height = 5.07
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 146"  
+   X = 4.96
+   Y = 3.73
+   Width = 3.27
+   Height = 5.07
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-22 75"  
+   ParentZoneIdx = 23
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 147"  
+   X = 3.41
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 151"  
+   X = 5.57
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-23 76"  
+   ParentZoneIdx = 25
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-24 77"  
+   ParentZoneIdx = 27
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 152"  
+   X = 4.15
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 153"  
+   X = 6.31
+   Y = 4
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-25"  
+   ParentZoneIdx = 27
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-26"  
+   ParentZoneIdx = 28
+   SegmentNumber = 0
+   ..
+
+ShellWiz   "First Floor"  
+   NamePrefix = "FF"
+   ScreenIDArrIdx = 1
+   ScreenIDArrID = 22
+   ShellPos_Dir = "North"
+   ShellPos_Dist = 0
+   ShellPos_Specify = 1
+   BldgX = 0
+   BldgY = 0
+   BldgZ = 4.8
+   BackgroundShell = "- none -"
+   Footprint = "- custom -"
+   Orientation = "North"
+   FlrToFlr = 9.5
+   FlrToCeiling = 8.5
+   ZoningPattern = "- custom -"
+   NumMCZnGrps = 0
+   DiagLink = "EL3 Upper BF Diag Data"
+   ZoningCurrent = 1
+   NumFloorVertices = 27
+   FloorVertX[1] = 0
+   FloorVertX[2] = 28.85
+   FloorVertX[3] = 37.85
+   FloorVertX[4] = 65.85
+   FloorVertX[5] = 74
+   FloorVertX[6] = 74
+   FloorVertX[7] = 88.15
+   FloorVertX[8] = 89.85
+   FloorVertX[9] = 89.85
+   FloorVertX[10] = 94.35
+   FloorVertX[11] = 94.35
+   FloorVertX[12] = 94.5
+   FloorVertX[13] = 103
+   FloorVertX[14] = 103
+   FloorVertX[15] = 108
+   FloorVertX[16] = 108
+   FloorVertX[17] = 93
+   FloorVertX[18] = 65.85
+   FloorVertX[19] = 55.2
+   FloorVertX[20] = 49.55
+   FloorVertX[21] = 37.85
+   FloorVertX[22] = 28.85
+   FloorVertX[23] = 17.2
+   FloorVertX[24] = 11.55
+   FloorVertX[25] = 0
+   FloorVertX[26] = 0
+   FloorVertX[27] = 0
+   FloorVertY[1] = 8
+   FloorVertY[2] = 8
+   FloorVertY[3] = 8
+   FloorVertY[4] = 8
+   FloorVertY[5] = 8
+   FloorVertY[6] = 0
+   FloorVertY[7] = 0
+   FloorVertY[8] = 1.65
+   FloorVertY[9] = 8
+   FloorVertY[10] = 8
+   FloorVertY[11] = 19
+   FloorVertY[12] = 19
+   FloorVertY[13] = 19
+   FloorVertY[14] = 27
+   FloorVertY[15] = 27
+   FloorVertY[16] = 40.65
+   FloorVertY[17] = 40.65
+   FloorVertY[18] = 40.65
+   FloorVertY[19] = 40.65
+   FloorVertY[20] = 40.65
+   FloorVertY[21] = 40.65
+   FloorVertY[22] = 40.65
+   FloorVertY[23] = 40.65
+   FloorVertY[24] = 40.65
+   FloorVertY[25] = 40.65
+   FloorVertY[26] = 25.75
+   FloorVertY[27] = 20.55
+   AdiabaticCurrent = 1
+   ZoneGroupsOK = 1
+   DfltZnGrpName[1] = "UBFUnderground Areas"
+   DfltZnGrpName[2] = "UBFGround Floor"
+   DfltZnGrpName[3] = "UBFGround Floor"
+   DfltZnGrpName[4] = "UBFTypical Floor(s)"
+   DfltZnGrpName[5] = "UBFTypical Floor(s)"
+   DfltZnGrpName[6] = "UBFTop Floor"
+   DfltZnGrpName[7] = "UBFTop Floor"
+   DfltZnGrpName[8] = "UBFData Center"
+   CustomFootprint = 1
+   CustomZoning = 1
+   ActiveZoneIndex = 29
+   CustomRoofZoning = -1
+   ActiveRoofZoneIdx = 1
+   FloorArea = 3461.45
+   FloorPerimLen = 296.319
+   LastFootprint = 1
+   NumExtDoors3[1] = 0
+   NumExtDoors4[1] = 0
+   NumExtDoors5[1] = 0
+   SkyZonesCurrent = 1
+   SkyltZones[1] = 1
+   SkyltZones[2] = 1
+   SkyltZones[3] = 1
+   SkyltZones[4] = 1
+   SkyltZones[5] = 1
+   SkyltZones[6] = 1
+   SkyltZones[7] = 1
+   SkyltZones[8] = 1
+   SkyltZones[9] = 1
+   SkyltZones[10] = 1
+   SkyltZones[11] = 1
+   SkyltZones[12] = 1
+   SkyltZones[13] = 1
+   SkyltZones[14] = 1
+   SkyltZones[15] = 1
+   SkyltZones[16] = 1
+   SkyltZones[17] = 1
+   SkyltZones[18] = 1
+   SkyltZones[19] = 1
+   SkyltZones[20] = 1
+   SkyltZones[21] = 1
+   SkyltZones[22] = 1
+   SkyltZones[23] = 1
+   SkyltZones[24] = 1
+   SkyltZones[25] = 1
+   SkyltZones[26] = 1
+   SkyltZones[27] = 1
+   SkyltZones[28] = 1
+   SkyltZones[29] = 1
+   SkyPosCurrent = 1
+   DayZonesCurrent[3] = 1
+   DayltZones[401] = 1
+   DayltZones[402] = 1
+   DayltZones[403] = 1
+   DayltZones[404] = 1
+   DayltZones[405] = 1
+   DayltZones[406] = 1
+   DayltZones[407] = 0
+   DayltZones[408] = 0
+   DayltZones[409] = 0
+   DayltZones[410] = 1
+   DayltZones[411] = 1
+   DayltZones[412] = 1
+   DayltZones[413] = 0
+   DayltZones[414] = 1
+   DayltZones[415] = 0
+   DayltZones[416] = 0
+   DayltZones[417] = 1
+   DayltZones[418] = 1
+   DayltZones[419] = 0
+   DayltZones[420] = 0
+   DayltZones[421] = 1
+   DayltZones[422] = 0
+   DayltZones[423] = 0
+   DayltZones[424] = 1
+   DayltZones[425] = 0
+   DayltZones[426] = 1
+   DayltZones[427] = 0
+   DayltZones[428] = 1
+   DayltZones[429] = 1
+   WinDoorCurrent = 1
+   DetailsCurrent = ( 1, 1, 1 )
+   BDLNumDayltCtrls[401] = 0
+   BDLNumDayltCtrls[402] = 0
+   BDLNumDayltCtrls[403] = 0
+   BDLNumDayltCtrls[404] = 0
+   BDLNumDayltCtrls[405] = 0
+   BDLNumDayltCtrls[406] = 0
+   BDLNumDayltCtrls[407] = 0
+   BDLNumDayltCtrls[408] = 0
+   BDLNumDayltCtrls[409] = 0
+   BDLNumDayltCtrls[410] = 0
+   BDLNumDayltCtrls[411] = 0
+   BDLNumDayltCtrls[412] = 0
+   BDLNumDayltCtrls[413] = 0
+   BDLNumDayltCtrls[414] = 0
+   BDLNumDayltCtrls[415] = 0
+   BDLNumDayltCtrls[416] = 0
+   BDLNumDayltCtrls[417] = 0
+   BDLNumDayltCtrls[418] = 0
+   BDLNumDayltCtrls[419] = 0
+   BDLNumDayltCtrls[420] = 0
+   BDLNumDayltCtrls[421] = 0
+   BDLNumDayltCtrls[422] = 0
+   BDLNumDayltCtrls[423] = 0
+   BDLNumDayltCtrls[424] = 0
+   BDLNumDayltCtrls[425] = 0
+   BDLNumDayltCtrls[426] = 0
+   BDLNumDayltCtrls[427] = 0
+   BDLNumDayltCtrls[428] = 0
+   BDLNumDayltCtrls[429] = 0
+   OccShape[1] = "EL3 Occup Profile (S1)"
+   ILShape[1] = "EL3 InsLtg Profile (S1)"
+   ELDayShapes = ( "EL3 ExtLtg DayShape (Jan)", 
+                   "EL3 ExtLtg DayShape (Feb)", 
+                   "EL3 ExtLtg DayShape (Mar)", 
+                   "EL3 ExtLtg DayShape (Apr)", 
+                   "EL3 ExtLtg DayShape (May)", 
+                   "EL3 ExtLtg DayShape (Jun)", 
+                   "EL3 ExtLtg DayShape (Jul)", 
+                   "EL3 ExtLtg DayShape (Aug)", 
+                   "EL3 ExtLtg DayShape (Sep)", 
+                   "EL3 ExtLtg DayShape (Oct)", 
+                   "EL3 ExtLtg DayShape (Nov)", 
+                   "EL3 ExtLtg DayShape (Dec)" )
+   MiscShape[1] = "EL3 Misc Profile (S1)"
+   DHWShape[1] = "EL3 DHW Profile (S1)"
+   GroundExtFacets[1] = "Facet-0-0 53"
+   GroundExtFacets[2] = "Facet-0-1 54"
+   GroundExtFacets[3] = "Facet-0-2 55"
+   GroundExtFacets[4] = "Facet-0-3 56"
+   GroundExtFacets[5] = "Facet-0-4 57"
+   GroundExtFacets[6] = "Facet-0-5 58"
+   GroundExtFacets[7] = "Facet-0-6 59"
+   GroundExtFacets[8] = "Facet-0-7 60"
+   GroundExtFacets[9] = "Facet-0-8 60"
+   GroundExtFacets[10] = "Facet-0-9 61"
+   GroundExtFacets[11] = "Facet-0-11 62"
+   GroundExtFacets[12] = "Facet-0-12 63"
+   GroundExtFacets[13] = "Facet-0-13 64"
+   GroundExtFacets[14] = "Facet-0-14 65"
+   GroundExtFacets[15] = "Facet-0-15 66"
+   GroundExtFacets[16] = "Facet-0-16 67"
+   GroundExtFacets[17] = "Facet-0-17 68"
+   GroundExtFacets[18] = "Facet-0-18 69"
+   GroundExtFacets[19] = "Facet-0-19 70"
+   GroundExtFacets[20] = "Facet-0-20 71"
+   GroundExtFacets[21] = "Facet-0-21 72"
+   GroundExtFacets[22] = "Facet-0-22 73"
+   GroundExtFacets[23] = "Facet-0-23 74"
+   GroundExtFacets[24] = "Facet-0-24 75"
+   GroundExtFacets[25] = "Facet-0-25 76"
+   GroundExtFacets[26] = "Facet-0-26 77"
+   DaylitAreaCurrent[3] = 1
+   RoofZoneErrorCode = 4
+   ..
+
+ShapeWiz   "EL3 InsLtg Profile (S1)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Jan)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Feb)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Mar)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Apr)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (May)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Jun)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Jul)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Aug)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Sep)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Oct)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Nov)"  
+   ..
+
+DayShape   "EL3 ExtLtg DayShape (Dec)"  
+   ..
+
+ShapeWiz   "EL3 Misc Profile (S1)"  
+   ..
+
+ShapeWiz   "EL3 DHW Profile (S1)"  
+   ..
+
+ShapeWiz   "EL3 Occup Profile (S1)"  
+   ..
+
+ZnGrpWiz   "EL3 UBFGround Floor"  
+   ShortName = "GndFlr"
+   ..
+
+CustomZone   "EL3 Custom Zone 30"  
+   NumVerts = 9
+   X[1] = 0
+   X[2] = 28.85
+   X[3] = 28.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 15.55
+   X[7] = 15.55
+   X[8] = 11.55
+   X[9] = 0
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 20.55
+   Y[8] = 20.55
+   Y[9] = 20.55
+   ..
+
+CustomZone   "EL3 Custom Zone 31"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 28.85
+   X[6] = 28.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 21.25
+   Y[5] = 21.25
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 32"  
+   NumVerts = 9
+   X[1] = 37.85
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 55.2
+   X[5] = 51.2
+   X[6] = 51.2
+   X[7] = 45.85
+   X[8] = 45.85
+   X[9] = 37.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 20.5
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 20.5
+   Y[9] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 33"  
+   NumVerts = 8
+   X[1] = 65.85
+   X[2] = 74
+   X[3] = 74
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 65.85
+   X[8] = 65.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 8.85
+   Y[4] = 8.85
+   Y[5] = 20.5
+   Y[6] = 21
+   Y[7] = 21
+   Y[8] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 34"  
+   NumVerts = 8
+   X[1] = 74
+   X[2] = 88.15
+   X[3] = 89.85
+   X[4] = 89.85
+   X[5] = 89.85
+   X[6] = 80.85
+   X[7] = 74.85
+   X[8] = 74
+   Y[1] = 0
+   Y[2] = 0
+   Y[3] = 1.65
+   Y[4] = 8
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 8.85
+   Y[8] = 8.85
+   ..
+
+CustomZone   "EL3 Custom Zone 35"  
+   NumVerts = 11
+   X[1] = 94.35
+   X[2] = 94.35
+   X[3] = 94.5
+   X[4] = 94.5
+   X[5] = 84.8
+   X[6] = 84.8
+   X[7] = 83.35
+   X[8] = 80.85
+   X[9] = 80.85
+   X[10] = 89.85
+   X[11] = 89.85
+   Y[1] = 8
+   Y[2] = 19
+   Y[3] = 19
+   Y[4] = 21.5
+   Y[5] = 21.5
+   Y[6] = 20.75
+   Y[7] = 19.3
+   Y[8] = 16.8
+   Y[9] = 8.85
+   Y[10] = 8.85
+   Y[11] = 8
+   ..
+
+CustomZone   "EL3 Custom Zone 36"  
+   NumVerts = 7
+   X[1] = 83.35
+   X[2] = 80.75
+   X[3] = 79.35
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 80.85
+   X[7] = 80.85
+   Y[1] = 19.3
+   Y[2] = 21.9
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 16.8
+   ..
+
+CustomZone   "EL3 Custom Zone 37"  
+   NumVerts = 8
+   X[1] = 80.75
+   X[2] = 80.8
+   X[3] = 80.8
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 74.85
+   X[8] = 79.35
+   Y[1] = 21.9
+   Y[2] = 21.95
+   Y[3] = 25.35
+   Y[4] = 25.35
+   Y[5] = 25
+   Y[6] = 21
+   Y[7] = 20.5
+   Y[8] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 38"  
+   NumVerts = 10
+   X[1] = 84.8
+   X[2] = 94.5
+   X[3] = 94.5
+   X[4] = 90.7
+   X[5] = 90.7
+   X[6] = 80.8
+   X[7] = 80.8
+   X[8] = 80.75
+   X[9] = 83.35
+   X[10] = 84.8
+   Y[1] = 21.5
+   Y[2] = 21.5
+   Y[3] = 27.5
+   Y[4] = 27.5
+   Y[5] = 25.15
+   Y[6] = 25.15
+   Y[7] = 21.95
+   Y[8] = 21.9
+   Y[9] = 19.3
+   Y[10] = 20.75
+   ..
+
+CustomZone   "EL3 Custom Zone 39"  
+   NumVerts = 6
+   X[1] = 103
+   X[2] = 103
+   X[3] = 103
+   X[4] = 94.5
+   X[5] = 94.5
+   X[6] = 94.5
+   Y[1] = 19
+   Y[2] = 27
+   Y[3] = 28.15
+   Y[4] = 28.15
+   Y[5] = 27.5
+   Y[6] = 19
+   ..
+
+CustomZone   "EL3 Custom Zone 40"  
+   NumVerts = 10
+   X[1] = 108
+   X[2] = 108
+   X[3] = 93
+   X[4] = 93
+   X[5] = 90.7
+   X[6] = 90.7
+   X[7] = 94.5
+   X[8] = 94.5
+   X[9] = 103
+   X[10] = 103
+   Y[1] = 27
+   Y[2] = 40.65
+   Y[3] = 40.65
+   Y[4] = 32.15
+   Y[5] = 32.15
+   Y[6] = 27.5
+   Y[7] = 27.5
+   Y[8] = 28.15
+   Y[9] = 28.15
+   Y[10] = 27
+   ..
+
+CustomZone   "EL3 Custom Zone 41"  
+   NumVerts = 11
+   X[1] = 93
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 65.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 80.8
+   X[8] = 80.8
+   X[9] = 90.7
+   X[10] = 90.7
+   X[11] = 93
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25
+   Y[5] = 25
+   Y[6] = 25.35
+   Y[7] = 25.35
+   Y[8] = 25.15
+   Y[9] = 25.15
+   Y[10] = 32.15
+   Y[11] = 32.15
+   ..
+
+CustomZone   "EL3 Custom Zone 42"  
+   NumVerts = 4
+   X[1] = 65.85
+   X[2] = 65.85
+   X[3] = 74.85
+   X[4] = 74.85
+   Y[1] = 25
+   Y[2] = 21
+   Y[3] = 21
+   Y[4] = 25
+   ..
+
+CustomZone   "EL3 Custom Zone 43"  
+   NumVerts = 5
+   X[1] = 65.85
+   X[2] = 55.2
+   X[3] = 55.2
+   X[4] = 55.2
+   X[5] = 65.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 25.75
+   Y[5] = 25.75
+   ..
+
+CustomZone   "EL3 Custom Zone 44"  
+   NumVerts = 4
+   X[1] = 55.2
+   X[2] = 55.2
+   X[3] = 65.85
+   X[4] = 65.85
+   Y[1] = 25.75
+   Y[2] = 20.5
+   Y[3] = 20.5
+   Y[4] = 25.75
+   ..
+
+CustomZone   "EL3 Custom Zone 45"  
+   NumVerts = 6
+   X[1] = 55.2
+   X[2] = 51.2
+   X[3] = 51.2
+   X[4] = 51.2
+   X[5] = 51.2
+   X[6] = 55.2
+   Y[1] = 29.5
+   Y[2] = 29.5
+   Y[3] = 25.25
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 46"  
+   NumVerts = 4
+   X[1] = 49.55
+   X[2] = 49.55
+   X[3] = 55.2
+   X[4] = 55.2
+   Y[1] = 40.65
+   Y[2] = 29.5
+   Y[3] = 29.5
+   Y[4] = 40.65
+   ..
+
+CustomZone   "EL3 Custom Zone 47"  
+   NumVerts = 8
+   X[1] = 49.55
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 43.85
+   X[6] = 51.2
+   X[7] = 51.2
+   X[8] = 49.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 28.75
+   Y[4] = 25.25
+   Y[5] = 25.25
+   Y[6] = 25.25
+   Y[7] = 29.5
+   Y[8] = 29.5
+   ..
+
+CustomZone   "EL3 Custom Zone 48"  
+   NumVerts = 5
+   X[1] = 43.85
+   X[2] = 43.85
+   X[3] = 45.85
+   X[4] = 51.2
+   X[5] = 51.2
+   Y[1] = 25.25
+   Y[2] = 22.8
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 25.25
+   ..
+
+CustomZone   "EL3 Custom Zone 49"  
+   NumVerts = 7
+   X[1] = 37.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 45.85
+   X[5] = 45.85
+   X[6] = 43.85
+   X[7] = 43.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 25.25
+   ..
+
+CustomZone   "EL3 Custom Zone 50"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 40.65
+   Y[2] = 28.75
+   Y[3] = 28.75
+   Y[4] = 40.65
+   ..
+
+CustomZone   "EL3 Custom Zone 51"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 28.75
+   Y[2] = 25.25
+   Y[3] = 25.25
+   Y[4] = 28.75
+   ..
+
+CustomZone   "EL3 Custom Zone 52"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 21.25
+   Y[4] = 25.25
+   ..
+
+CustomZone   "EL3 Custom Zone 53"  
+   NumVerts = 9
+   X[1] = 28.85
+   X[2] = 17.2
+   X[3] = 17.2
+   X[4] = 15.55
+   X[5] = 15.55
+   X[6] = 20.85
+   X[7] = 22.85
+   X[8] = 22.85
+   X[9] = 28.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 25.25
+   Y[9] = 25.25
+   ..
+
+CustomZone   "EL3 Custom Zone 54"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 22.85
+   X[3] = 22.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 28.85
+   Y[1] = 25.25
+   Y[2] = 25.25
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL3 Custom Zone 55"  
+   NumVerts = 5
+   X[1] = 17.2
+   X[2] = 11.55
+   X[3] = 11.55
+   X[4] = 15.55
+   X[5] = 17.2
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 29.5
+   ..
+
+CustomZone   "EL3 Custom Zone 56"  
+   NumVerts = 4
+   X[1] = 11.55
+   X[2] = 11.55
+   X[3] = 15.55
+   X[4] = 15.55
+   Y[1] = 29.5
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 29.5
+   ..
+
+CustomZone   "EL3 Custom Zone 57"  
+   NumVerts = 5
+   X[1] = 11.55
+   X[2] = 0
+   X[3] = 0
+   X[4] = 11.55
+   X[5] = 11.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25.75
+   Y[5] = 29.5
+   ..
+
+CustomZone   "EL3 Custom Zone 58"  
+   NumVerts = 4
+   X[1] = 0
+   X[2] = 0
+   X[3] = 11.55
+   X[4] = 11.55
+   Y[1] = 25.75
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 25.75
+   ..
+
+FacetWiz   "Facet-0-0 53"  
+   ParentZoneIdx = 0
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 71"  
+   X = 5.45
+   Y = 1.5
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 72"  
+   X = 8.04
+   Y = 1.5
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 73"  
+   X = 10.63
+   Y = 1.5
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 74"  
+   X = 20.1
+   Y = 3.9
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 75"  
+   X = 22.15
+   Y = 3.9
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-1 54"  
+   ParentZoneIdx = 0
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-2 55"  
+   ParentZoneIdx = 1
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 76"  
+   X = 0.28
+   Y = 0
+   Width = 3.26
+   Height = 1.46
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 77"  
+   X = 5.46
+   Y = 0
+   Width = 3.26
+   Height = 1.46
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-3 56"  
+   ParentZoneIdx = 2
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 78"  
+   X = 3.95
+   Y = 3.9
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 79"  
+   X = 6
+   Y = 3.9
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 80"  
+   X = 15.6
+   Y = 1.5
+   Width = 2.5
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 81"  
+   X = 18.1
+   Y = 1.5
+   Width = 2.5
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 82"  
+   X = 20.6
+   Y = 1.5
+   Width = 2.5
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-4 57"  
+   ParentZoneIdx = 3
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 83"  
+   X = 2.37
+   Y = 0
+   Width = 3.26
+   Height = 1.46
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-5 58"  
+   ParentZoneIdx = 4
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 84"  
+   X = 0.71
+   Y = 4.5
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-6 59"  
+   ParentZoneIdx = 4
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-7 60"  
+   ParentZoneIdx = 4
+   SegmentNumber = 2
+   ..
+
+FacetWiz   "Facet-0-8 60"  
+   ParentZoneIdx = 4
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-9 61"  
+   ParentZoneIdx = 5
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-11 62"  
+   ParentZoneIdx = 5
+   SegmentNumber = 10
+   ..
+
+FacetWiz   "Facet-0-12 63"  
+   ParentZoneIdx = 9
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-13 64"  
+   ParentZoneIdx = 9
+   SegmentNumber = 4
+   ..
+
+FacetWiz   "Facet-0-14 65"  
+   ParentZoneIdx = 10
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-15 66"  
+   ParentZoneIdx = 10
+   SegmentNumber = 1
+   ..
+
+WinWiz   "Custom Window 85"  
+   X = 4.9
+   Y = 3
+   Width = 2.16
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 86"  
+   X = 7.06
+   Y = 3
+   Width = 2.16
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-16 67"  
+   ParentZoneIdx = 10
+   SegmentNumber = 9
+   ..
+
+FacetWiz   "Facet-0-17 68"  
+   ParentZoneIdx = 11
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 87"  
+   X = 3.99
+   Y = 1.53
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 88"  
+   X = 6.24
+   Y = 1.53
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 89"  
+   X = 8.49
+   Y = 1.53
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 90"  
+   X = 17.07
+   Y = 3.93
+   Width = 2.16
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 91"  
+   X = 19.13
+   Y = 3.93
+   Width = 2.06
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-18 69"  
+   ParentZoneIdx = 13
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 92"  
+   X = 2.62
+   Y = 3
+   Width = 2.16
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 93"  
+   X = 4.78
+   Y = 3
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-19 70"  
+   ParentZoneIdx = 16
+   SegmentNumber = 3
+   ..
+
+FacetWiz   "Facet-0-20 71"  
+   ParentZoneIdx = 17
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 94"  
+   X = 3.82
+   Y = 3
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 95"  
+   X = 5.98
+   Y = 3
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-21 72"  
+   ParentZoneIdx = 20
+   SegmentNumber = 3
+   ..
+
+WinWiz   "Custom Window 96"  
+   X = 0.75
+   Y = 0
+   Width = 3.27
+   Height = 1.46
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 97"  
+   X = 4.96
+   Y = 0
+   Width = 3.27
+   Height = 1.46
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 1
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-22 73"  
+   ParentZoneIdx = 23
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 98"  
+   X = 3.41
+   Y = 3
+   Width = 2.165
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 148"  
+   X = 5.57
+   Y = 3
+   Width = 2.16
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-23 74"  
+   ParentZoneIdx = 25
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-24 75"  
+   ParentZoneIdx = 27
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 149"  
+   X = 4.15
+   Y = 3
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 150"  
+   X = 6.31
+   Y = 3
+   Width = 2.16
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-25 76"  
+   ParentZoneIdx = 27
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-26 77"  
+   ParentZoneIdx = 28
+   SegmentNumber = 0
+   ..
+
+ShellWiz   "Second Floor"  
+   NamePrefix = "SF"
+   ScreenIDArrIdx = 1
+   ScreenIDArrID = 22
+   ShellPos_Dir = "North"
+   ShellPos_Dist = 0
+   ShellPos_Specify = 1
+   BldgX = 0
+   BldgY = 0
+   BldgZ = 14.3
+   BackgroundShell = "- none -"
+   Footprint = "- custom -"
+   Orientation = "North"
+   FlrToFlr = 9.5
+   FlrToCeiling = 8.5
+   ZoningPattern = "- custom -"
+   NumMCZnGrps = 0
+   DiagLink = "EL4 Upper BF Diag Data"
+   ZoningCurrent = 1
+   NumFloorVertices = 27
+   FloorVertX[1] = 0
+   FloorVertX[2] = 28.85
+   FloorVertX[3] = 37.85
+   FloorVertX[4] = 65.85
+   FloorVertX[5] = 74
+   FloorVertX[6] = 74
+   FloorVertX[7] = 88.15
+   FloorVertX[8] = 89.85
+   FloorVertX[9] = 89.85
+   FloorVertX[10] = 94.35
+   FloorVertX[11] = 94.35
+   FloorVertX[12] = 94.5
+   FloorVertX[13] = 103
+   FloorVertX[14] = 103
+   FloorVertX[15] = 108
+   FloorVertX[16] = 108
+   FloorVertX[17] = 93
+   FloorVertX[18] = 65.85
+   FloorVertX[19] = 55.2
+   FloorVertX[20] = 49.55
+   FloorVertX[21] = 37.85
+   FloorVertX[22] = 28.85
+   FloorVertX[23] = 17.2
+   FloorVertX[24] = 11.55
+   FloorVertX[25] = 0
+   FloorVertX[26] = 0
+   FloorVertX[27] = 0
+   FloorVertY[1] = 8
+   FloorVertY[2] = 8
+   FloorVertY[3] = 8
+   FloorVertY[4] = 8
+   FloorVertY[5] = 8
+   FloorVertY[6] = 0
+   FloorVertY[7] = 0
+   FloorVertY[8] = 1.65
+   FloorVertY[9] = 8
+   FloorVertY[10] = 8
+   FloorVertY[11] = 19
+   FloorVertY[12] = 19
+   FloorVertY[13] = 19
+   FloorVertY[14] = 27
+   FloorVertY[15] = 27
+   FloorVertY[16] = 40.65
+   FloorVertY[17] = 40.65
+   FloorVertY[18] = 40.65
+   FloorVertY[19] = 40.65
+   FloorVertY[20] = 40.65
+   FloorVertY[21] = 40.65
+   FloorVertY[22] = 40.65
+   FloorVertY[23] = 40.65
+   FloorVertY[24] = 40.65
+   FloorVertY[25] = 40.65
+   FloorVertY[26] = 25.75
+   FloorVertY[27] = 20.55
+   AdiabaticCurrent = 1
+   ZoneGroupsOK = 1
+   DfltZnGrpName[1] = "UBFUnderground Areas"
+   DfltZnGrpName[2] = "UBFGround Floor"
+   DfltZnGrpName[3] = "UBFGround Floor"
+   DfltZnGrpName[4] = "UBFTypical Floor(s)"
+   DfltZnGrpName[5] = "UBFTypical Floor(s)"
+   DfltZnGrpName[6] = "UBFTop Floor"
+   DfltZnGrpName[7] = "UBFTop Floor"
+   DfltZnGrpName[8] = "UBFData Center"
+   CustomFootprint = 1
+   CustomZoning = 1
+   ActiveZoneIndex = 29
+   CustomRoofZoning = -1
+   ActiveRoofZoneIdx = 1
+   FloorArea = 3461.45
+   FloorPerimLen = 296.319
+   LastFootprint = 1
+   NumExtDoors3[1] = 0
+   NumExtDoors4[1] = 0
+   NumExtDoors5[1] = 0
+   SkyZonesCurrent = 1
+   SkyltZones[1] = 1
+   SkyltZones[2] = 1
+   SkyltZones[3] = 1
+   SkyltZones[4] = 1
+   SkyltZones[5] = 1
+   SkyltZones[6] = 1
+   SkyltZones[7] = 1
+   SkyltZones[8] = 1
+   SkyltZones[9] = 1
+   SkyltZones[10] = 1
+   SkyltZones[11] = 1
+   SkyltZones[12] = 1
+   SkyltZones[13] = 1
+   SkyltZones[14] = 1
+   SkyltZones[15] = 1
+   SkyltZones[16] = 1
+   SkyltZones[17] = 1
+   SkyltZones[18] = 1
+   SkyltZones[19] = 1
+   SkyltZones[20] = 1
+   SkyltZones[21] = 1
+   SkyltZones[22] = 1
+   SkyltZones[23] = 1
+   SkyltZones[24] = 1
+   SkyltZones[25] = 1
+   SkyltZones[26] = 1
+   SkyltZones[27] = 1
+   SkyltZones[28] = 1
+   SkyltZones[29] = 1
+   SkyPosCurrent = 1
+   DayZonesCurrent[3] = 1
+   DayltZones[401] = 1
+   DayltZones[402] = 1
+   DayltZones[403] = 1
+   DayltZones[404] = 1
+   DayltZones[405] = 1
+   DayltZones[406] = 1
+   DayltZones[407] = 0
+   DayltZones[408] = 0
+   DayltZones[409] = 0
+   DayltZones[410] = 1
+   DayltZones[411] = 1
+   DayltZones[412] = 1
+   DayltZones[413] = 0
+   DayltZones[414] = 1
+   DayltZones[415] = 0
+   DayltZones[416] = 0
+   DayltZones[417] = 1
+   DayltZones[418] = 1
+   DayltZones[419] = 0
+   DayltZones[420] = 0
+   DayltZones[421] = 1
+   DayltZones[422] = 0
+   DayltZones[423] = 0
+   DayltZones[424] = 1
+   DayltZones[425] = 0
+   DayltZones[426] = 1
+   DayltZones[427] = 0
+   DayltZones[428] = 1
+   DayltZones[429] = 1
+   WinDoorCurrent = 1
+   DetailsCurrent = ( 1, 1, 1 )
+   BDLNumDayltCtrls[401] = 0
+   BDLNumDayltCtrls[402] = 0
+   BDLNumDayltCtrls[403] = 0
+   BDLNumDayltCtrls[404] = 0
+   BDLNumDayltCtrls[405] = 0
+   BDLNumDayltCtrls[406] = 0
+   BDLNumDayltCtrls[407] = 0
+   BDLNumDayltCtrls[408] = 0
+   BDLNumDayltCtrls[409] = 0
+   BDLNumDayltCtrls[410] = 0
+   BDLNumDayltCtrls[411] = 0
+   BDLNumDayltCtrls[412] = 0
+   BDLNumDayltCtrls[413] = 0
+   BDLNumDayltCtrls[414] = 0
+   BDLNumDayltCtrls[415] = 0
+   BDLNumDayltCtrls[416] = 0
+   BDLNumDayltCtrls[417] = 0
+   BDLNumDayltCtrls[418] = 0
+   BDLNumDayltCtrls[419] = 0
+   BDLNumDayltCtrls[420] = 0
+   BDLNumDayltCtrls[421] = 0
+   BDLNumDayltCtrls[422] = 0
+   BDLNumDayltCtrls[423] = 0
+   BDLNumDayltCtrls[424] = 0
+   BDLNumDayltCtrls[425] = 0
+   BDLNumDayltCtrls[426] = 0
+   BDLNumDayltCtrls[427] = 0
+   BDLNumDayltCtrls[428] = 0
+   BDLNumDayltCtrls[429] = 0
+   OccShape[1] = "EL4 Occup Profile (S1)"
+   ILShape[1] = "EL4 InsLtg Profile (S1)"
+   ELDayShapes = ( "EL4 ExtLtg DayShape (Jan)", 
+                   "EL4 ExtLtg DayShape (Feb)", 
+                   "EL4 ExtLtg DayShape (Mar)", 
+                   "EL4 ExtLtg DayShape (Apr)", 
+                   "EL4 ExtLtg DayShape (May)", 
+                   "EL4 ExtLtg DayShape (Jun)", 
+                   "EL4 ExtLtg DayShape (Jul)", 
+                   "EL4 ExtLtg DayShape (Aug)", 
+                   "EL4 ExtLtg DayShape (Sep)", 
+                   "EL4 ExtLtg DayShape (Oct)", 
+                   "EL4 ExtLtg DayShape (Nov)", 
+                   "EL4 ExtLtg DayShape (Dec)" )
+   MiscShape[1] = "EL4 Misc Profile (S1)"
+   DHWShape[1] = "EL4 DHW Profile (S1)"
+   GroundExtFacets[1] = "Facet-0-0 54"
+   GroundExtFacets[2] = "Facet-0-1 55"
+   GroundExtFacets[3] = "Facet-0-2 56"
+   GroundExtFacets[4] = "Facet-0-3 57"
+   GroundExtFacets[5] = "Facet-0-4 58"
+   GroundExtFacets[6] = "Facet-0-5 59"
+   GroundExtFacets[7] = "Facet-0-6"
+   GroundExtFacets[8] = "Facet-0-7"
+   GroundExtFacets[9] = "Facet-0-8 61"
+   GroundExtFacets[10] = "Facet-0-9"
+   GroundExtFacets[11] = "Facet-0-11"
+   GroundExtFacets[12] = "Facet-0-12"
+   GroundExtFacets[13] = "Facet-0-13"
+   GroundExtFacets[14] = "Facet-0-14"
+   GroundExtFacets[15] = "Facet-0-15"
+   GroundExtFacets[16] = "Facet-0-16"
+   GroundExtFacets[17] = "Facet-0-17"
+   GroundExtFacets[18] = "Facet-0-18"
+   GroundExtFacets[19] = "Facet-0-19"
+   GroundExtFacets[20] = "Facet-0-20"
+   GroundExtFacets[21] = "Facet-0-21"
+   GroundExtFacets[22] = "Facet-0-22"
+   GroundExtFacets[23] = "Facet-0-23"
+   GroundExtFacets[24] = "Facet-0-24"
+   GroundExtFacets[25] = "Facet-0-25 77"
+   GroundExtFacets[26] = "Facet-0-26 78"
+   DaylitAreaCurrent[3] = 1
+   RoofZoneErrorCode = 4
+   ..
+
+ShapeWiz   "EL4 InsLtg Profile (S1)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Jan)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Feb)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Mar)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Apr)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (May)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Jun)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Jul)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Aug)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Sep)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Oct)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Nov)"  
+   ..
+
+DayShape   "EL4 ExtLtg DayShape (Dec)"  
+   ..
+
+ShapeWiz   "EL4 Misc Profile (S1)"  
+   ..
+
+ShapeWiz   "EL4 DHW Profile (S1)"  
+   ..
+
+ShapeWiz   "EL4 Occup Profile (S1)"  
+   ..
+
+ZnGrpWiz   "EL4 UBFGround Floor"  
+   ShortName = "GndFlr"
+   ..
+
+CustomZone   "EL4 Custom Zone 30"  
+   NumVerts = 9
+   X[1] = 0
+   X[2] = 28.85
+   X[3] = 28.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 15.55
+   X[7] = 15.55
+   X[8] = 11.55
+   X[9] = 0
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 20.55
+   Y[8] = 20.55
+   Y[9] = 20.55
+   ..
+
+CustomZone   "EL4 Custom Zone 31"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 28.85
+   X[6] = 28.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 21.25
+   Y[5] = 21.25
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 32"  
+   NumVerts = 9
+   X[1] = 37.85
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 55.2
+   X[5] = 51.2
+   X[6] = 51.2
+   X[7] = 45.85
+   X[8] = 45.85
+   X[9] = 37.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 20.5
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 20.5
+   Y[9] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 33"  
+   NumVerts = 8
+   X[1] = 65.85
+   X[2] = 74
+   X[3] = 74
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 65.85
+   X[8] = 65.85
+   Y[1] = 8
+   Y[2] = 8
+   Y[3] = 8.85
+   Y[4] = 8.85
+   Y[5] = 20.5
+   Y[6] = 21
+   Y[7] = 21
+   Y[8] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 34"  
+   NumVerts = 8
+   X[1] = 74
+   X[2] = 88.15
+   X[3] = 89.85
+   X[4] = 89.85
+   X[5] = 89.85
+   X[6] = 80.85
+   X[7] = 74.85
+   X[8] = 74
+   Y[1] = 0
+   Y[2] = 0
+   Y[3] = 1.65
+   Y[4] = 8
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 8.85
+   Y[8] = 8.85
+   ..
+
+CustomZone   "EL4 Custom Zone 35"  
+   NumVerts = 11
+   X[1] = 94.35
+   X[2] = 94.35
+   X[3] = 94.5
+   X[4] = 94.5
+   X[5] = 84.8
+   X[6] = 84.8
+   X[7] = 83.35
+   X[8] = 80.85
+   X[9] = 80.85
+   X[10] = 89.85
+   X[11] = 89.85
+   Y[1] = 8
+   Y[2] = 19
+   Y[3] = 19
+   Y[4] = 21.5
+   Y[5] = 21.5
+   Y[6] = 20.75
+   Y[7] = 19.3
+   Y[8] = 16.8
+   Y[9] = 8.85
+   Y[10] = 8.85
+   Y[11] = 8
+   ..
+
+CustomZone   "EL4 Custom Zone 36"  
+   NumVerts = 7
+   X[1] = 83.35
+   X[2] = 80.75
+   X[3] = 79.35
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 80.85
+   X[7] = 80.85
+   Y[1] = 19.3
+   Y[2] = 21.9
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 8.85
+   Y[6] = 8.85
+   Y[7] = 16.8
+   ..
+
+CustomZone   "EL4 Custom Zone 37"  
+   NumVerts = 8
+   X[1] = 80.75
+   X[2] = 80.8
+   X[3] = 80.8
+   X[4] = 74.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 74.85
+   X[8] = 79.35
+   Y[1] = 21.9
+   Y[2] = 21.95
+   Y[3] = 25.35
+   Y[4] = 25.35
+   Y[5] = 25
+   Y[6] = 21
+   Y[7] = 20.5
+   Y[8] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 38"  
+   NumVerts = 10
+   X[1] = 84.8
+   X[2] = 94.5
+   X[3] = 94.5
+   X[4] = 90.7
+   X[5] = 90.7
+   X[6] = 80.8
+   X[7] = 80.8
+   X[8] = 80.75
+   X[9] = 83.35
+   X[10] = 84.8
+   Y[1] = 21.5
+   Y[2] = 21.5
+   Y[3] = 27.5
+   Y[4] = 27.5
+   Y[5] = 25.15
+   Y[6] = 25.15
+   Y[7] = 21.95
+   Y[8] = 21.9
+   Y[9] = 19.3
+   Y[10] = 20.75
+   ..
+
+CustomZone   "EL4 Custom Zone 39"  
+   NumVerts = 6
+   X[1] = 103
+   X[2] = 103
+   X[3] = 103
+   X[4] = 94.5
+   X[5] = 94.5
+   X[6] = 94.5
+   Y[1] = 19
+   Y[2] = 27
+   Y[3] = 28.15
+   Y[4] = 28.15
+   Y[5] = 27.5
+   Y[6] = 19
+   ..
+
+CustomZone   "EL4 Custom Zone 40"  
+   NumVerts = 10
+   X[1] = 108
+   X[2] = 108
+   X[3] = 93
+   X[4] = 93
+   X[5] = 90.7
+   X[6] = 90.7
+   X[7] = 94.5
+   X[8] = 94.5
+   X[9] = 103
+   X[10] = 103
+   Y[1] = 27
+   Y[2] = 40.65
+   Y[3] = 40.65
+   Y[4] = 32.15
+   Y[5] = 32.15
+   Y[6] = 27.5
+   Y[7] = 27.5
+   Y[8] = 28.15
+   Y[9] = 28.15
+   Y[10] = 27
+   ..
+
+CustomZone   "EL4 Custom Zone 41"  
+   NumVerts = 11
+   X[1] = 93
+   X[2] = 65.85
+   X[3] = 65.85
+   X[4] = 65.85
+   X[5] = 74.85
+   X[6] = 74.85
+   X[7] = 80.8
+   X[8] = 80.8
+   X[9] = 90.7
+   X[10] = 90.7
+   X[11] = 93
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25
+   Y[5] = 25
+   Y[6] = 25.35
+   Y[7] = 25.35
+   Y[8] = 25.15
+   Y[9] = 25.15
+   Y[10] = 32.15
+   Y[11] = 32.15
+   ..
+
+CustomZone   "EL4 Custom Zone 42"  
+   NumVerts = 4
+   X[1] = 65.85
+   X[2] = 65.85
+   X[3] = 74.85
+   X[4] = 74.85
+   Y[1] = 25
+   Y[2] = 21
+   Y[3] = 21
+   Y[4] = 25
+   ..
+
+CustomZone   "EL4 Custom Zone 43"  
+   NumVerts = 5
+   X[1] = 65.85
+   X[2] = 55.2
+   X[3] = 55.2
+   X[4] = 55.2
+   X[5] = 65.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 25.75
+   Y[5] = 25.75
+   ..
+
+CustomZone   "EL4 Custom Zone 44"  
+   NumVerts = 4
+   X[1] = 55.2
+   X[2] = 55.2
+   X[3] = 65.85
+   X[4] = 65.85
+   Y[1] = 25.75
+   Y[2] = 20.5
+   Y[3] = 20.5
+   Y[4] = 25.75
+   ..
+
+CustomZone   "EL4 Custom Zone 45"  
+   NumVerts = 6
+   X[1] = 55.2
+   X[2] = 51.2
+   X[3] = 51.2
+   X[4] = 51.2
+   X[5] = 51.2
+   X[6] = 55.2
+   Y[1] = 29.5
+   Y[2] = 29.5
+   Y[3] = 25.25
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 46"  
+   NumVerts = 4
+   X[1] = 49.55
+   X[2] = 49.55
+   X[3] = 55.2
+   X[4] = 55.2
+   Y[1] = 40.65
+   Y[2] = 29.5
+   Y[3] = 29.5
+   Y[4] = 40.65
+   ..
+
+CustomZone   "EL4 Custom Zone 47"  
+   NumVerts = 8
+   X[1] = 49.55
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 37.85
+   X[5] = 43.85
+   X[6] = 51.2
+   X[7] = 51.2
+   X[8] = 49.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 28.75
+   Y[4] = 25.25
+   Y[5] = 25.25
+   Y[6] = 25.25
+   Y[7] = 29.5
+   Y[8] = 29.5
+   ..
+
+CustomZone   "EL4 Custom Zone 48"  
+   NumVerts = 5
+   X[1] = 43.85
+   X[2] = 43.85
+   X[3] = 45.85
+   X[4] = 51.2
+   X[5] = 51.2
+   Y[1] = 25.25
+   Y[2] = 22.8
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 25.25
+   ..
+
+CustomZone   "EL4 Custom Zone 49"  
+   NumVerts = 7
+   X[1] = 37.85
+   X[2] = 37.85
+   X[3] = 37.85
+   X[4] = 45.85
+   X[5] = 45.85
+   X[6] = 43.85
+   X[7] = 43.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 20.5
+   Y[4] = 20.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 25.25
+   ..
+
+CustomZone   "EL4 Custom Zone 50"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 40.65
+   Y[2] = 28.75
+   Y[3] = 28.75
+   Y[4] = 40.65
+   ..
+
+CustomZone   "EL4 Custom Zone 51"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 28.75
+   Y[2] = 25.25
+   Y[3] = 25.25
+   Y[4] = 28.75
+   ..
+
+CustomZone   "EL4 Custom Zone 52"  
+   NumVerts = 4
+   X[1] = 28.85
+   X[2] = 28.85
+   X[3] = 37.85
+   X[4] = 37.85
+   Y[1] = 25.25
+   Y[2] = 21.25
+   Y[3] = 21.25
+   Y[4] = 25.25
+   ..
+
+CustomZone   "EL4 Custom Zone 53"  
+   NumVerts = 9
+   X[1] = 28.85
+   X[2] = 17.2
+   X[3] = 17.2
+   X[4] = 15.55
+   X[5] = 15.55
+   X[6] = 20.85
+   X[7] = 22.85
+   X[8] = 22.85
+   X[9] = 28.85
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 22.8
+   Y[6] = 22.8
+   Y[7] = 22.8
+   Y[8] = 25.25
+   Y[9] = 25.25
+   ..
+
+CustomZone   "EL4 Custom Zone 54"  
+   NumVerts = 6
+   X[1] = 28.85
+   X[2] = 22.85
+   X[3] = 22.85
+   X[4] = 20.85
+   X[5] = 20.85
+   X[6] = 28.85
+   Y[1] = 25.25
+   Y[2] = 25.25
+   Y[3] = 22.8
+   Y[4] = 22.8
+   Y[5] = 20.5
+   Y[6] = 20.5
+   ..
+
+CustomZone   "EL4 Custom Zone 55"  
+   NumVerts = 5
+   X[1] = 17.2
+   X[2] = 11.55
+   X[3] = 11.55
+   X[4] = 15.55
+   X[5] = 17.2
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 29.5
+   Y[4] = 29.5
+   Y[5] = 29.5
+   ..
+
+CustomZone   "EL4 Custom Zone 56"  
+   NumVerts = 4
+   X[1] = 11.55
+   X[2] = 11.55
+   X[3] = 15.55
+   X[4] = 15.55
+   Y[1] = 29.5
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 29.5
+   ..
+
+CustomZone   "EL4 Custom Zone 57"  
+   NumVerts = 5
+   X[1] = 11.55
+   X[2] = 0
+   X[3] = 0
+   X[4] = 11.55
+   X[5] = 11.55
+   Y[1] = 40.65
+   Y[2] = 40.65
+   Y[3] = 25.75
+   Y[4] = 25.75
+   Y[5] = 29.5
+   ..
+
+CustomZone   "EL4 Custom Zone 58"  
+   NumVerts = 4
+   X[1] = 0
+   X[2] = 0
+   X[3] = 11.55
+   X[4] = 11.55
+   Y[1] = 25.75
+   Y[2] = 20.55
+   Y[3] = 20.55
+   Y[4] = 25.75
+   ..
+
+FacetWiz   "Facet-0-0 54"  
+   ParentZoneIdx = 0
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 99"  
+   X = 5.45
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 100"  
+   X = 8.04
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 101"  
+   X = 10.63
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 102"  
+   X = 20.1
+   Y = 3.7
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 103"  
+   X = 22.15
+   Y = 3.7
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 104"  
+   X = 24.2
+   Y = 3.7
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-1 55"  
+   ParentZoneIdx = 0
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-2 56"  
+   ParentZoneIdx = 1
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 105"  
+   X = 2.85
+   Y = 3.65
+   Width = 3.2
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-3 57"  
+   ParentZoneIdx = 2
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 106"  
+   X = 3.95
+   Y = 3.7
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 107"  
+   X = 6
+   Y = 3.7
+   Width = 2.05
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 108"  
+   X = 15.6
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 109"  
+   X = 18.19
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 110"  
+   X = 20.78
+   Y = 1.33
+   Width = 2.59
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-4 58"  
+   ParentZoneIdx = 3
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 111"  
+   X = 2.85
+   Y = 3.65
+   Width = 3.2
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-5 59"  
+   ParentZoneIdx = 4
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 112"  
+   X = 0.71
+   Y = 4
+   Width = 2.25
+   Height = 3
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-6"  
+   ParentZoneIdx = 4
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-7"  
+   ParentZoneIdx = 4
+   SegmentNumber = 2
+   ..
+
+FacetWiz   "Facet-0-8 61"  
+   ParentZoneIdx = 4
+   SegmentNumber = 8
+   ..
+
+FacetWiz   "Facet-0-9"  
+   ParentZoneIdx = 5
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-11"  
+   ParentZoneIdx = 5
+   SegmentNumber = 10
+   ..
+
+FacetWiz   "Facet-0-12"  
+   ParentZoneIdx = 9
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-13"  
+   ParentZoneIdx = 9
+   SegmentNumber = 4
+   ..
+
+FacetWiz   "Facet-0-14"  
+   ParentZoneIdx = 10
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-15"  
+   ParentZoneIdx = 10
+   SegmentNumber = 1
+   ..
+
+WinWiz   "Custom Window 113"  
+   X = 4.9
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 114"  
+   X = 7.06
+   Y = 2.83
+   Width = 2.16
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-16"  
+   ParentZoneIdx = 10
+   SegmentNumber = 9
+   ..
+
+FacetWiz   "Facet-0-17"  
+   ParentZoneIdx = 11
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 115"  
+   X = 3.99
+   Y = 1.33
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 116"  
+   X = 6.24
+   Y = 1.33
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 117"  
+   X = 8.49
+   Y = 1.33
+   Width = 2.25
+   Height = 5.6
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 118"  
+   X = 17.07
+   Y = 3.73
+   Width = 2.055
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 119"  
+   X = 19.125
+   Y = 3.73
+   Width = 2.055
+   Height = 3.2
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-18"  
+   ParentZoneIdx = 13
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 120"  
+   X = 2.62
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 121"  
+   X = 4.78
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-19"  
+   ParentZoneIdx = 16
+   SegmentNumber = 3
+   ..
+
+FacetWiz   "Facet-0-20"  
+   ParentZoneIdx = 17
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 122"  
+   X = 3.82
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 123"  
+   X = 5.98
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-21"  
+   ParentZoneIdx = 20
+   SegmentNumber = 3
+   ..
+
+WinWiz   "Custom Window 124"  
+   X = 2.86
+   Y = 3.65
+   Width = 3.26
+   Height = 3.26
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-22"  
+   ParentZoneIdx = 23
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 125"  
+   X = 3.41
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 126"  
+   X = 5.57
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-23"  
+   ParentZoneIdx = 25
+   SegmentNumber = 0
+   ..
+
+FacetWiz   "Facet-0-24"  
+   ParentZoneIdx = 27
+   SegmentNumber = 0
+   ..
+
+WinWiz   "Custom Window 127"  
+   X = 4.15
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+WinWiz   "Custom Window 128"  
+   X = 6.31
+   Y = 2.83
+   Width = 2.165
+   Height = 4.1
+   FramePercent = -1
+   FrameWidth = 0
+   IsDoor = 0
+   GlassTypeIdx = 0
+   ..
+
+FacetWiz   "Facet-0-25 77"  
+   ParentZoneIdx = 27
+   SegmentNumber = 1
+   ..
+
+FacetWiz   "Facet-0-26 78"  
+   ParentZoneIdx = 28
+   SegmentNumber = 0
+   ..
+
+DiagData   "Bldg Envelope & Loads 1 Diag Data"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL2 Bldg Envelope & Loads 1 Diag Data"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL2 Bldg Envelope & Loads 1 Diag Data (Copy)"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL3 Bldg Envelope & Loads 1 Diag Data (Copy)"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL2 Bldg Envelope & Loads 1 Diag Data (Copy2)"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL3 Bldg Envelope & Loads 1 Diag Data (Copy2)"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL4 Bldg Envelope & Loads 1 Diag Data (Copy2)"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "Upper BF Diag Data"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL3 Upper BF Diag Data"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+DiagData   "EL4 Upper BF Diag Data"  
+   PolyWndGridRes = 2
+   PolyWndLwrLeftX = -11
+   PolyWndLwrLeftY = -18.5
+   PolyWndWidth = 130.25
+   ShowCADLayer[1] = 1
+   ShowCADLayer[2] = 1
+   ShowCADLayer[3] = 0
+   ShowCADLayer[4] = 0
+   CADFileComp = "eQuest SLD - DXF"
+   ..
+
+CADFile   "eQuest SLD - DXF"  
+   ScaleUnits = 3
+   ScaleValue = 0.001
+   OriginX = 1863.55
+   OriginY = 189.758
+   Azimuth = 0
+   ..
+
+HVACWiz   "HVAC System 1"  
+   ScreenIDArrIdx = 0
+   ScreenIDArrID = 112
+   ..
+
+DXCWWiz   "Water-Cooled DX System"  
+   ..
+
+WSECWWiz   "Wtr-Side Econo System"  
+   ..
+
+WLHPWiz   "WSHP System"  
+   ..
+
+GSHPWiz   "GSHP System"  
+   ..
+
+PrimWiz   "Primary HVAC Plant"  
+   ..
+
+DHWWiz   "DHW Plant 1"  
+   ScreenIDArrIdx = 0
+   ..
+
+FacetColor   "By Wall Type"  
+   FacetType = "Walls"
+   ColorOption = "By Wall Type"
+   ..
+
+FacetColor   "By Construction"  
+   FacetType = "Walls"
+   ColorOption = "By Construction"
+   ..
+
+FacetColor   "Uniform"  
+   FacetType = "Windows"
+   ColorOption = "Uniform"
+   ..
+
+FacetColor   "By Glass Type"  
+   FacetType = "Windows"
+   ColorOption = "By Glass Type"
+   ..
+
+Light3D   "Light3D - Default"  
+   Type = "Default"
+   ..
+
+Light3D   "Light3D - User1"  
+   Type = "User Defined 1"
+   ..
+
+Light3D   "Light3D - User2"  
+   Type = "User Defined 2"
+   ..
+
+Light3D   "Light3D - User3"  
+   Type = "User Defined 3"
+   ..
+
+Light3D   "Light3D - User4"  
+   Type = "User Defined 4"
+   ..
+
+Light3D   "Light3D - User5"  
+   Type = "User Defined 5"
+   ..
+
+ERateWiz   "Custom Elec Rate"  
+   Version = 1
+   CustChargeAmt[1] = 5
+   UniformChargeKW[1] = 0.05
+   TOUPeriodsChecked = 1
+   TOUPeriodErrSeas1 = " "
+   TOUPeriodErrS1b = " "
+   ..
+
+FRateWiz   "Custom Gas Rate"  
+   Version = 1
+   ..
+
+
+END_OF_FILE
